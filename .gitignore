@@ -1,0 +1,25 @@
+# ҮСХ-ны бичил өгөгдөл болон түүнээс гаргасан өрхийн түвшний файлыг НИЙТЛЭХГҮЙ
+data/*
+!data/README.md
+!data/food_groups.csv
+*.dta
+*.sav
+*.pkl
+*.npy
+*.npz
+
+# Тооцооны гаралт
+out/*
+tab/*
+fig/*
+sim/*
+!out/.gitkeep
+!tab/.gitkeep
+!fig/.gitkeep
+!sim/.gitkeep
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+*.log
