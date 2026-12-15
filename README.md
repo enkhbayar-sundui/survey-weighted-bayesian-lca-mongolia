@@ -56,7 +56,6 @@ code/ppc.py                  model-fit check (marginal and pairwise co-consumpti
 code/deff_by_stratum.py      design effects by stratum
 code/talon_sensitivity.py    food-voucher shares with parameter uncertainty propagated
 code/figs4.py, figs5.py, figs_app.py   figures
-stata/check_fruit_2025.do    Stata check: share of households with no fruit in the survey week (2025)
 ```
 
 ## How to run
