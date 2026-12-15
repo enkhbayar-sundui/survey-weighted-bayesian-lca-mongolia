@@ -94,7 +94,14 @@ All paths are relative to the repository root; set `HSES_LCA_ROOT` to use anothe
 
 ## Data
 
-The HSES microdata belong to the National Statistics Office of Mongolia and are distributed by the NSO under its own terms. They are **not** part of this repository, and `.gitignore` excludes `data/`, `*.dta` and all household-level outputs. Only aggregated results and the product-to-group mapping are published.
+The HSES microdata belong to the National Statistics Office of Mongolia (NSO) and can be downloaded, after free registration, from the NSO microdata catalogue (NADA): <https://nada.nso.mn/mn/index.php/catalog/?page=1&sort_by=year&sort_order=desc&ps=15>
+
+| Survey | Catalogue entry | DDI ID |
+|---|---|---|
+| HSES 2024 (ӨНЭЗС 2024) | <https://nada.nso.mn/mn/index.php/catalog/118> | DDI-MN-NSO-HSES-2024-v0.1 |
+| HSES 2025 (ӨНЭЗС 2025) | <https://nada.nso.mn/mn/index.php/catalog/125> | DDI-MN-NSO-HSES-2025-v0.1 |
+
+Use of the data is subject to the NSO's terms of use. The microdata are **not** part of this repository, and `.gitignore` excludes `data/`, `*.dta` and all household-level outputs. Only aggregated results and the product-to-group mapping are published.
 
 ## Citation
 
@@ -118,7 +125,7 @@ Methods: Wu, Williams, Savitsky & Stephenson (2024); Savitsky & Toth (2016); Wil
 
 **Гол үр дүн (ӨНЭЗС 2024).** 6 хэв маяг (22.2, 18.4, 17.1, 15.0, 14.1, 13.2%); «Мах, цагаан идээ давамгайлсан уламжлалт» хэв маягийн өрхүүдийн зүрх судасны өвчнөөр тусламж авах стандартчилсан магадлал 14.1% буюу А1-ээс 3.2 пунктээр (0.4; 6.3) өндөр. 2024 оны зургаан хэв маяг 2025 оны өгөгдөлд дахин илэрсэн.
 
-**Өгөгдөл.** ҮСХ-ны бичил өгөгдлийг энэ repository-д оруулаагүй. Өгөгдлийг ҮСХ-ноос авч `data/raw/` хавтсанд байршуулаад `scripts/01_prepare_data.py`-г ажиллуулна (`data/README.md`).
+**Өгөгдөл.** ҮСХ-ны бичил өгөгдлийг энэ repository-д оруулаагүй. ӨНЭЗС 2024 ба 2025 оны өгөгдлийг ҮСХ-ны анхдагч мэдээллийн каталогоос (NADA) системд бүртгүүлсний дараа татаж авах боломжтой: <https://nada.nso.mn/mn/index.php/catalog/?page=1&sort_by=year&sort_order=desc&ps=15> (ӨНЭЗС 2024 — [catalog/118](https://nada.nso.mn/mn/index.php/catalog/118), ӨНЭЗС 2025 — [catalog/125](https://nada.nso.mn/mn/index.php/catalog/125)). Татсан файлуудыг `data/raw/` хавтсанд байршуулаад `scripts/01_prepare_data.py`-г ажиллуулна (`data/README.md`).
 
 **Ажиллуулах дараалал** дээрх «How to run» хэсэгт бий.
 
